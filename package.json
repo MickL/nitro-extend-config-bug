@@ -1,0 +1,14 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite dev",
+    "preview": "vite preview",
+    "format": "oxfmt"
+  },
+  "devDependencies": {
+    "nitro": "latest",
+    "oxfmt": "^0.41.0",
+    "vite": "latest"
+  }
+}
